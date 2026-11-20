@@ -1,16 +1,10 @@
-## 👋 Hi, I'm Sai Prasad
-
-I'm a software developer passionate about developing intelligent applications using modern technologies.
+K.Sai Prasad
 
 ### Areas of Interest
 - Artificial Intelligence
 - Full-Stack Development
 - Backend Engineering
 - Cloud Computing
-
-I believe in writing clean, maintainable code and building solutions that create real value.
-
-📫 Open to internships, collaborations, and exciting opportunities.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/k-saiprasad11/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saiprasad.2302@gmail.com) 
