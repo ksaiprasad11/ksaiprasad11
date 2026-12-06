@@ -31,7 +31,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="second-file" alt="Developer Illustration" width="100%" />
+      <img src="second-file/download.jpg" alt="Developer Illustration" width="100%" />
     </td>
   </tr>
 </table>
