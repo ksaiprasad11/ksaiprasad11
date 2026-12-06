@@ -1,6 +1,6 @@
 <!-- Top Banner -->
 <p align="center">
-  <img src="final-touch" alt="Header Banner" width="100%" />
+  <img src="final-touch/The-Final-Touch.jpg" alt="Header Banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm ksaiprasad</h1>
